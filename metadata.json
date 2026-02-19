@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Villarreal Arquitectura Atemporal Hub",
+  "description": "A high-end construction management and CRM platform for architects and clients, featuring project tracking, financial oversight, commercial pipeline, and document management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
